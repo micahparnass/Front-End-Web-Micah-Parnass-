@@ -5,7 +5,12 @@ or rooms in a fantastical house. The user navigates these poetic rooms by clicki
 Sitemap:
 <img width="563" height="384" alt="roomswordarchitecturesitemap" src="https://github.com/user-attachments/assets/ebcbaa6b-f07b-4318-886b-8cd0848f50fa" />
 Userflow:
-<img width="347" height="268" alt="roomsgamewordarchitectureuserflow" src="https://github.com/user-attachments/assets/e73037bc-5370-4dde-8fe3-f93b92c88e53" />
+<img width="346" height="267" alt="roomsgamewordarchitectureuserflow" src="https://github.com/user-attachments/assets/f4294130-24e7-4990-9fbd-5539241a4988" />
 Wireframe:
-<img width="576" height="561" alt="room4wireframe" src="https://github.com/user-attachments/assets/5dd52d02-1fdb-4971-8577-67f3b8297a53" />
+<img width="575" height="560" alt="room4wireframe" src="https://github.com/user-attachments/assets/4a7d6431-1bc2-476c-8f07-5a23784b572e" />
+
+Website navigation example:
+https://www.classicnystreetgangs.com/
+
+This website uses graphics as buttons and I find navigation difficult but funny and inspiring. 
 
